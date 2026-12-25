@@ -1,0 +1,151 @@
+{
+  "onboarding": {
+    "slide1": {
+      "title": "Find Your Dream Venue",
+      "description": "Browse through hundreds of stunning wedding halls"
+    },
+    "slide2": {
+      "title": "Easy Booking Process",
+      "description": "Book your perfect venue in just a few taps"
+    },
+    "slide3": {
+      "title": "Manage Everything",
+      "description": "Track bookings, payments, and special requests"
+    },
+    "skip": "Skip",
+    "next": "Next",
+    "getStarted": "Get Started"
+  },
+  "auth": {
+    "welcomeBack": "Welcome back",
+    "signInToContinue": "Sign in to continue your account",
+    "getStarted": "Get Started",
+    "createNewAccount": "Create a new account",
+    "email": "email",
+    "password": "Password",
+    "phoneNumber": "Phone number",
+    "fullName": "Full name",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "newMember": "New Member?",
+    "alreadyMember": "Already a member?",
+    "registerNow": "Register now",
+    "logIn": "Log In",
+    "next": "Next",
+    "signUp": "Sign Up",
+    "verification": "Verification",
+    "verificationMessage": "Please enter the 4-digit code sent to your",
+    "verify": "Verify",
+    "didNotReceiveCode": "Didn't receive any code?",
+    "resendAgain": "Resend Again",
+    "orContinueWith": "Or continue with",
+    "byCreatingAccount": "By creating an account you have to agree with our terms & conditions."
+  },
+  "welcome": {
+    "title": "Welcome To Home",
+    "message": "Currently The Next Part of Home Activity & Implementation is under development. The Upcoming Part 1 is coming Soon",
+    "continue": "Continue"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "filter": "Filter",
+    "apply": "Apply",
+    "reset": "Reset",
+    "back": "Back",
+    "ok": "OK",
+    "viewAll": "View all"
+  },
+  "tabs": {
+    "home": "Home",
+    "search": "Search",
+    "bookings": "My Bookings",
+    "profile": "Profile",
+    "halls": "Halls"
+  },
+  "halls": {
+    "title": "Find a hall",
+    "searchPlaceholder": "Search by name or city",
+    "resultCount": "{{count}} venues",
+    "emptyTitle": "No venues found",
+    "emptyBody": "Try a different search or clear the filters.",
+    "notFound": "This venue is no longer available.",
+    "reviews": "reviews",
+    "location": "Location",
+    "capacity": "Guests",
+    "category": "Style",
+    "about": "About this venue",
+    "amenities": "What's included",
+    "startingAt": "Starting at",
+    "bookNow": "Book now",
+    "categories": {
+      "all": "All",
+      "luxury": "Luxury",
+      "budget": "Budget",
+      "outdoor": "Outdoor",
+      "modern": "Modern"
+    },
+    "sort": {
+      "recommended": "Recommended",
+      "priceLow": "Price: low to high",
+      "priceHigh": "Price: high to low",
+      "rating": "Top rated"
+    },
+    "amenity": {
+      "parking": "Parking",
+      "catering": "Catering",
+      "airConditioning": "Air conditioning",
+      "soundSystem": "Sound system",
+      "stage": "Stage",
+      "bridalSuite": "Bridal suite",
+      "outdoorArea": "Outdoor area",
+      "valet": "Valet",
+      "photography": "Photography",
+      "decoration": "Decoration"
+    }
+  },
+  "booking": {
+    "title": "Book your date",
+    "selectDate": "Choose a date",
+    "guests": "Guests",
+    "package": "Package",
+    "notes": "Special requests",
+    "notesPlaceholder": "Anything the venue should know?",
+    "hallRental": "Hall rental",
+    "serviceFee": "Service fee",
+    "total": "Total",
+    "confirm": "Confirm booking",
+    "confirmedTitle": "Booking confirmed",
+    "confirmedBody": "{{hall}} is reserved for {{date}}.\nReference: {{ref}}"
+  },
+  "profile": {
+    "guestName": "Bilal Saad",
+    "guestSubtitle": "Planning a wedding",
+    "activeBookings": "Bookings",
+    "saved": "Saved",
+    "bookings": "Bookings",
+    "favorites": "Saved",
+    "noBookingsTitle": "No bookings yet",
+    "noBookingsBody": "When you reserve a venue it will appear here.",
+    "noFavoritesTitle": "Nothing saved yet",
+    "noFavoritesBody": "Tap the heart on a venue to keep it here.",
+    "cancelBooking": "Cancel booking",
+    "cancelTitle": "Cancel this booking?",
+    "cancelBody": "This cannot be undone.",
+    "cancelConfirm": "Yes, cancel",
+    "language": "Language",
+    "settings": "Settings",
+    "logout": "Log out",
+    "status": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "cancelled": "Cancelled"
+    }
+  }
+}

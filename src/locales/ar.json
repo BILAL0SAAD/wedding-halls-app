@@ -1,0 +1,151 @@
+{
+  "onboarding": {
+    "slide1": {
+      "title": "اعثر على قاعة أحلامك",
+      "description": "تصفح مئات قاعات الأفراح المذهلة"
+    },
+    "slide2": {
+      "title": "عملية حجز سهلة",
+      "description": "احجز قاعتك المثالية ببضع نقرات فقط"
+    },
+    "slide3": {
+      "title": "إدارة كل شيء",
+      "description": "تتبع الحجوزات والمدفوعات والطلبات الخاصة"
+    },
+    "skip": "تخطي",
+    "next": "التالي",
+    "getStarted": "ابدأ الآن"
+  },
+  "auth": {
+    "welcomeBack": "مرحباً بعودتك",
+    "signInToContinue": "قم بتسجيل الدخول للمتابعة إلى حسابك",
+    "getStarted": "ابدأ الآن",
+    "createNewAccount": "إنشاء حساب جديد",
+    "email": "بريدك الإلكتروني",
+    "password": "كلمة المرور",
+    "phoneNumber": "رقم الهاتف",
+    "fullName": "الاسم الكامل",
+    "rememberMe": "تذكرني",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "newMember": "عضو جديد؟",
+    "alreadyMember": "لديك حساب بالفعل؟",
+    "registerNow": "سجل الآن",
+    "logIn": "تسجيل الدخول",
+    "next": "التالي",
+    "signUp": "إنشاء حساب",
+    "verification": "التحقق",
+    "verificationMessage": "الرجاء إدخال الرمز المكون من 4 أرقام المرسل إلى",
+    "verify": "تحقق",
+    "didNotReceiveCode": "لم تستلم أي رمز؟",
+    "resendAgain": "إعادة الإرسال",
+    "orContinueWith": "أو المتابعة باستخدام",
+    "byCreatingAccount": "بإنشاء حساب ، يجب عليك الموافقة على الشروط والأحكام الخاصة بنا."
+  },
+  "welcome": {
+    "title": "مرحباً بك في الصفحة الرئيسية",
+    "message": "حالياً الجزء التالي من النشاط الرئيسي والتنفيذ قيد التطوير. الجزء القادم 1 قريباً",
+    "continue": "متابعة"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ ما",
+    "retry": "إعادة المحاولة",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "search": "بحث",
+    "filter": "تصفية",
+    "apply": "تطبيق",
+    "reset": "إعادة تعيين",
+    "back": "رجوع",
+    "ok": "حسناً",
+    "viewAll": "عرض الكل"
+  },
+  "tabs": {
+    "home": "الرئيسية",
+    "search": "بحث",
+    "bookings": "حجوزاتي",
+    "profile": "الملف الشخصي",
+    "halls": "القاعات"
+  },
+  "halls": {
+    "title": "ابحث عن قاعة",
+    "searchPlaceholder": "ابحث بالاسم أو المدينة",
+    "resultCount": "{{count}} قاعة",
+    "emptyTitle": "لا توجد نتائج",
+    "emptyBody": "جرّب بحثاً آخر أو امسح عوامل التصفية.",
+    "notFound": "هذه القاعة لم تعد متاحة.",
+    "reviews": "تقييم",
+    "location": "الموقع",
+    "capacity": "الضيوف",
+    "category": "النمط",
+    "about": "عن القاعة",
+    "amenities": "ما تشمله",
+    "startingAt": "تبدأ من",
+    "bookNow": "احجز الآن",
+    "categories": {
+      "all": "الكل",
+      "luxury": "فاخرة",
+      "budget": "اقتصادية",
+      "outdoor": "في الهواء الطلق",
+      "modern": "عصرية"
+    },
+    "sort": {
+      "recommended": "موصى بها",
+      "priceLow": "السعر: من الأقل",
+      "priceHigh": "السعر: من الأعلى",
+      "rating": "الأعلى تقييماً"
+    },
+    "amenity": {
+      "parking": "موقف سيارات",
+      "catering": "ضيافة",
+      "airConditioning": "تكييف",
+      "soundSystem": "نظام صوتي",
+      "stage": "مسرح",
+      "bridalSuite": "جناح العروس",
+      "outdoorArea": "مساحة خارجية",
+      "valet": "صف السيارات",
+      "photography": "تصوير",
+      "decoration": "تزيين"
+    }
+  },
+  "booking": {
+    "title": "احجز موعدك",
+    "selectDate": "اختر التاريخ",
+    "guests": "الضيوف",
+    "package": "الباقة",
+    "notes": "طلبات خاصة",
+    "notesPlaceholder": "هل هناك ما يجب أن تعرفه القاعة؟",
+    "hallRental": "إيجار القاعة",
+    "serviceFee": "رسوم الخدمة",
+    "total": "الإجمالي",
+    "confirm": "تأكيد الحجز",
+    "confirmedTitle": "تم تأكيد الحجز",
+    "confirmedBody": "تم حجز {{hall}} بتاريخ {{date}}.\nرقم الحجز: {{ref}}"
+  },
+  "profile": {
+    "guestName": "بلال سعد",
+    "guestSubtitle": "يخطط لحفل زفاف",
+    "activeBookings": "الحجوزات",
+    "saved": "المحفوظة",
+    "bookings": "الحجوزات",
+    "favorites": "المحفوظة",
+    "noBookingsTitle": "لا توجد حجوزات بعد",
+    "noBookingsBody": "عند حجز قاعة ستظهر هنا.",
+    "noFavoritesTitle": "لا يوجد محفوظات",
+    "noFavoritesBody": "اضغط على القلب لحفظ قاعة هنا.",
+    "cancelBooking": "إلغاء الحجز",
+    "cancelTitle": "إلغاء هذا الحجز؟",
+    "cancelBody": "لا يمكن التراجع عن هذا الإجراء.",
+    "cancelConfirm": "نعم، ألغِ",
+    "language": "اللغة",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج",
+    "status": {
+      "pending": "قيد الانتظار",
+      "confirmed": "مؤكد",
+      "cancelled": "ملغى"
+    }
+  }
+}
